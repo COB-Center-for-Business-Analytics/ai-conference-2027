@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Conference mark">
+  <!-- Original conference mark (not a university logo): an abstract network of connected nodes. -->
+  <rect width="64" height="64" rx="14" fill="#043927"/>
+  <g stroke="#c4b581" stroke-width="3" stroke-linecap="round" fill="none">
+    <path d="M18 44 32 18 46 44Z"/>
+    <path d="M32 18v14M18 44l14-12 14 12"/>
+  </g>
+  <g fill="#c4b581">
+    <circle cx="32" cy="18" r="5"/>
+    <circle cx="18" cy="44" r="5"/>
+    <circle cx="46" cy="44" r="5"/>
+  </g>
+  <circle cx="32" cy="32" r="5" fill="#ffffff"/>
+</svg>
